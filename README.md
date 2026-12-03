@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35818967/README.md)
 # Spoken language detector
 
 Record or upload speech and get the language back, with the top five candidates and confidence scores.
